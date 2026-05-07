@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  /*font-family: 'Segoe UI', sans-serif;*/
+  background: #1b1b1b; /* deep dark */
+  color: #f5e6d3; /* warm cream text */
+}
+
+.header {
+  background: #3e2723;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+
+  padding: 20px;
+  border-bottom: 2px solid #5d4037;
+}
+
+/* BIG LOGO */
+.logo {
+  width: 100px;   /* make logo large */
+  height: auto;
+
+  border-radius: 50%;
+
+  /*box-shadow: 0 4px 10px rgba(0,0,0,0.5);*/
+}
+
+/* TITLE */
+.title-text h1 {
+  margin: 0;
+  font-size: 48px;
+
+  color: #ffcc80;
+}
+
+.title-text p {
+  margin-top: 10px;
+  font-size: 18px;
+
+  color: #f5e6d3;
+}
+
+/* GRID */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  gap: 25px;
+  padding: 30px;
+}
+
+/* CARD */
+.card {
+  background: #2c2c2c; /* dark card */
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  /*transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);*/
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin-top: 10px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #ffcc80; /* warm highlight */
+  font-weight: bold;
+}
+
+.card a:hover {
+  color: #ffe0b2;
+}
+
+/* FOOTER */
+footer {
+  background: #3e2723;
+  color: #f5e6d3;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #5d4037;
+}
+
+.socials a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #ffcc80;
+  font-weight: bold;
+}
+
+.socials a:hover {
+  color: #ffe0b2;
+}
